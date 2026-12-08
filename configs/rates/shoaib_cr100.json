@@ -1,0 +1,140 @@
+{
+  "dataset": "shoaib",
+  "target_cr": 100,
+  "input_length": 120,
+  "modality_lengths": {
+    "smartphone_ACC": 120,
+    "smartphone_GYRO": 120,
+    "smartphone_MAG": 120
+  },
+  "modality_channels": {
+    "smartphone_ACC": 3,
+    "smartphone_GYRO": 3,
+    "smartphone_MAG": 3
+  },
+  "raw_bits": 34560,
+  "normalization_payload_bits": 144,
+  "normalization_bits_per_stat": 8,
+  "available_fsq_bits": 201,
+  "estimated_encoder_len": 60,
+  "original_mod_scales": {
+    "smartphone_ACC": [
+      4,
+      2,
+      1
+    ],
+    "smartphone_GYRO": [
+      4,
+      2,
+      1
+    ],
+    "smartphone_MAG": [
+      4,
+      2,
+      1
+    ]
+  },
+  "mod_scales": {
+    "smartphone_ACC": [
+      4
+    ],
+    "smartphone_GYRO": [
+      4
+    ],
+    "smartphone_MAG": [
+      4
+    ]
+  },
+  "modality_rate_weights": {
+    "smartphone_ACC": 1.0,
+    "smartphone_GYRO": 1.0,
+    "smartphone_MAG": 1.0
+  },
+  "pruned_scales": [
+    1,
+    2
+  ],
+  "single_scale_policy_applied": false,
+  "single_scale_upgrade_trace": [],
+  "scale_token_counts": {
+    "4": 90
+  },
+  "min_required_bits": 90,
+  "allocated_bits_per_code": {
+    "4": 2
+  },
+  "scale_configs": {
+    "64": {
+      "n_shared": 4,
+      "n_private": 4,
+      "atom_len": 512,
+      "fsq_levels": [
+        3,
+        3
+      ]
+    },
+    "32": {
+      "n_shared": 8,
+      "n_private": 8,
+      "atom_len": 256,
+      "fsq_levels": [
+        8,
+        7,
+        5
+      ]
+    },
+    "16": {
+      "n_shared": 12,
+      "n_private": 12,
+      "atom_len": 128,
+      "fsq_levels": [
+        8,
+        7,
+        5
+      ]
+    },
+    "8": {
+      "n_shared": 8,
+      "n_private": 8,
+      "atom_len": 128,
+      "fsq_levels": [
+        4,
+        4
+      ]
+    },
+    "4": {
+      "n_shared": 16,
+      "n_private": 16,
+      "atom_len": 64,
+      "fsq_levels": [
+        2,
+        2
+      ]
+    },
+    "2": {
+      "n_shared": 24,
+      "n_private": 32,
+      "atom_len": 32,
+      "fsq_levels": [
+        8,
+        5,
+        5,
+        5
+      ]
+    },
+    "1": {
+      "n_shared": 32,
+      "n_private": 64,
+      "atom_len": 16,
+      "fsq_levels": [
+        8,
+        8,
+        8,
+        8
+      ]
+    }
+  },
+  "feasible": true,
+  "nominal_payload_bits": 324,
+  "nominal_realized_cr": 106.66666666666667
+}

@@ -1,0 +1,19 @@
+{
+  "name": "wesad",
+  "data_subdir": "WESAD_Processed",
+  "modalities": ["chest_ACC", "chest_ECG", "chest_EMG", "chest_RESP", "chest_EDA", "chest_TEMP", "wrist_ACC", "wrist_BVP", "wrist_EDA", "wrist_TEMP"],
+  "channels": {"chest_ACC": 3, "chest_ECG": 1, "chest_EMG": 1, "chest_RESP": 1, "chest_EDA": 1, "chest_TEMP": 1, "wrist_ACC": 3, "wrist_BVP": 1, "wrist_EDA": 1, "wrist_TEMP": 1},
+  "lengths": {"chest_ACC": 5600, "chest_ECG": 5600, "chest_EMG": 5600, "chest_RESP": 5600, "chest_EDA": 5600, "chest_TEMP": 5600, "wrist_ACC": 256, "wrist_BVP": 512, "wrist_EDA": 32, "wrist_TEMP": 32},
+  "atom_lens": {"chest_ACC": 32, "chest_ECG": 32, "chest_EMG": 32, "chest_RESP": 32, "chest_EDA": 32, "chest_TEMP": 32, "wrist_ACC": 16, "wrist_BVP": 16, "wrist_EDA": 4, "wrist_TEMP": 4},
+  "splits": {
+    "train": ["S2", "S3", "S4", "S5", "S6", "S7", "S8", "S9", "S10", "S11"],
+    "validation": ["S16", "S17"],
+    "test": ["S13", "S14", "S15"]
+  },
+  "label_offset": -1,
+  "modality_weights": {"chest_ACC": 1.0, "chest_ECG": 2.0, "chest_EMG": 0.5, "chest_RESP": 1.5, "chest_EDA": 0.5, "chest_TEMP": 0.3, "wrist_ACC": 1.5, "wrist_BVP": 2.0, "wrist_EDA": 0.5, "wrist_TEMP": 0.3},
+  "stft_modalities": ["chest_ACC", "chest_ECG", "chest_EMG", "wrist_ACC", "wrist_BVP"],
+  "dtw_modalities": ["wrist_ACC", "wrist_BVP", "wrist_EDA", "wrist_TEMP"],
+  "correlation_modalities": ["chest_ACC", "chest_ECG", "chest_EMG", "chest_RESP", "chest_EDA", "chest_TEMP"]
+}
+

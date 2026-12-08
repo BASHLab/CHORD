@@ -1,0 +1,260 @@
+{
+  "dataset": "etth1",
+  "target_cr": 8,
+  "input_length": 512,
+  "modality_lengths": {
+    "HUFL": 512,
+    "HULL": 512,
+    "MUFL": 512,
+    "MULL": 512,
+    "LUFL": 512,
+    "LULL": 512,
+    "OT": 512
+  },
+  "modality_channels": {
+    "HUFL": 1,
+    "HULL": 1,
+    "MUFL": 1,
+    "MULL": 1,
+    "LUFL": 1,
+    "LULL": 1,
+    "OT": 1
+  },
+  "raw_bits": 114688,
+  "normalization_payload_bits": 448,
+  "normalization_bits_per_stat": 32,
+  "available_fsq_bits": 13888,
+  "estimated_encoder_len": 256,
+  "original_mod_scales": {
+    "HUFL": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "HULL": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "MUFL": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "MULL": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "LUFL": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "LULL": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "OT": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ]
+  },
+  "mod_scales": {
+    "HUFL": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "HULL": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "MUFL": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "MULL": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "LUFL": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "LULL": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ],
+    "OT": [
+      64,
+      32,
+      16,
+      8,
+      4,
+      2,
+      1
+    ]
+  },
+  "modality_rate_weights": {
+    "HUFL": 1.0,
+    "HULL": 1.0,
+    "MUFL": 1.0,
+    "MULL": 1.0,
+    "LUFL": 1.0,
+    "LULL": 1.0,
+    "OT": 1.0
+  },
+  "pruned_scales": [],
+  "single_scale_policy_applied": false,
+  "single_scale_upgrade_trace": [],
+  "scale_token_counts": {
+    "64": 56,
+    "32": 112,
+    "16": 224,
+    "8": 448,
+    "4": 896,
+    "2": 1792,
+    "1": 3584
+  },
+  "min_required_bits": 7112,
+  "allocated_bits_per_code": {
+    "64": 12,
+    "32": 12,
+    "16": 12,
+    "8": 6,
+    "4": 1,
+    "2": 1,
+    "1": 1
+  },
+  "scale_configs": {
+    "64": {
+      "n_shared": 5,
+      "n_private": 5,
+      "atom_len": 256,
+      "fsq_levels": [
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    "32": {
+      "n_shared": 10,
+      "n_private": 10,
+      "atom_len": 256,
+      "fsq_levels": [
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    "16": {
+      "n_shared": 14,
+      "n_private": 14,
+      "atom_len": 147,
+      "fsq_levels": [
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    "8": {
+      "n_shared": 10,
+      "n_private": 10,
+      "atom_len": 147,
+      "fsq_levels": [
+        4,
+        4,
+        2,
+        2
+      ]
+    },
+    "4": {
+      "n_shared": 39,
+      "n_private": 39,
+      "atom_len": 116,
+      "fsq_levels": [
+        2
+      ]
+    },
+    "2": {
+      "n_shared": 76,
+      "n_private": 101,
+      "atom_len": 69,
+      "fsq_levels": [
+        2
+      ]
+    },
+    "1": {
+      "n_shared": 111,
+      "n_private": 222,
+      "atom_len": 37,
+      "fsq_levels": [
+        2
+      ]
+    }
+  },
+  "feasible": true
+}

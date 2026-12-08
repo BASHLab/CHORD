@@ -1,0 +1,17 @@
+{
+  "checkpoint_load": {
+    "missing": [],
+    "unexpected": []
+  },
+  "dataset": "motion",
+  "fsq_bits": 1888800,
+  "mae": 0.42275786512556673,
+  "mse": 0.9143465348822376,
+  "nmse": 0.042758887449164486,
+  "normalization_bits": 302208,
+  "prefix_length": null,
+  "raw_bits": 18132480,
+  "realized_cr": 8.275862068965518,
+  "snr_db": 13.689736127853394,
+  "target_cr": 8.0
+}

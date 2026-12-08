@@ -1,0 +1,6 @@
+/home/bluitel/NeurIPS/STAMP_AAAI/src/chord/model.py:106: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /opt/conda/conda-bld/pytorch_1729647352509/work/aten/src/ATen/native/Convolution.cpp:1036.)
+  return F.conv1d(upsampled, self.dictionary(), padding="same")
+/home/bluitel/NeurIPS/STAMP_AAAI/src/chord/model.py:106: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /opt/conda/conda-bld/pytorch_1729647352509/work/aten/src/ATen/native/Convolution.cpp:1036.)
+  return F.conv1d(upsampled, self.dictionary(), padding="same")
+/home/bluitel/NeurIPS/STAMP_AAAI/src/chord/model.py:106: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /opt/conda/conda-bld/pytorch_1729647352509/work/aten/src/ATen/native/Convolution.cpp:1036.)
+  return F.conv1d(upsampled, self.dictionary(), padding="same")

@@ -1,0 +1,164 @@
+{
+  "dataset": "dalia",
+  "target_cr": 500,
+  "input_length": 5600,
+  "modality_lengths": {
+    "wrist_ACC": 256,
+    "wrist_BVP": 512,
+    "wrist_EDA": 32,
+    "wrist_TEMP": 32,
+    "chest_ACC": 5600
+  },
+  "modality_channels": {
+    "wrist_ACC": 3,
+    "wrist_BVP": 1,
+    "wrist_EDA": 1,
+    "wrist_TEMP": 1,
+    "chest_ACC": 3
+  },
+  "raw_bits": 580608,
+  "normalization_payload_bits": 144,
+  "normalization_bits_per_stat": 8,
+  "available_fsq_bits": 1017,
+  "estimated_encoder_len": 2800,
+  "original_mod_scales": {
+    "chest_ACC": [
+      8,
+      4,
+      2,
+      1
+    ],
+    "wrist_ACC": [
+      4,
+      2,
+      1
+    ],
+    "wrist_BVP": [
+      4,
+      2,
+      1
+    ],
+    "wrist_EDA": [
+      2,
+      1
+    ],
+    "wrist_TEMP": [
+      2,
+      1
+    ]
+  },
+  "mod_scales": {
+    "chest_ACC": [
+      8
+    ],
+    "wrist_ACC": [
+      4
+    ],
+    "wrist_BVP": [
+      4
+    ],
+    "wrist_EDA": [
+      2
+    ],
+    "wrist_TEMP": [
+      2
+    ]
+  },
+  "modality_rate_weights": {
+    "chest_ACC": 21.875,
+    "wrist_ACC": 1.0,
+    "wrist_BVP": 2.0,
+    "wrist_EDA": 0.125,
+    "wrist_TEMP": 0.125
+  },
+  "pruned_scales": [
+    1,
+    2,
+    4
+  ],
+  "single_scale_policy_applied": true,
+  "single_scale_upgrade_trace": [],
+  "scale_token_counts": {
+    "8": 700,
+    "4": 192,
+    "2": 32
+  },
+  "min_required_bits": 924,
+  "allocated_bits_per_code": {
+    "8": 1,
+    "4": 1,
+    "2": 4
+  },
+  "scale_configs": {
+    "64": {
+      "n_shared": 4,
+      "n_private": 4,
+      "atom_len": 512,
+      "fsq_levels": [
+        3,
+        3
+      ]
+    },
+    "32": {
+      "n_shared": 8,
+      "n_private": 8,
+      "atom_len": 256,
+      "fsq_levels": [
+        8,
+        7,
+        5
+      ]
+    },
+    "16": {
+      "n_shared": 12,
+      "n_private": 12,
+      "atom_len": 128,
+      "fsq_levels": [
+        8,
+        7,
+        5
+      ]
+    },
+    "8": {
+      "n_shared": 19,
+      "n_private": 19,
+      "atom_len": 234,
+      "fsq_levels": [
+        2
+      ]
+    },
+    "4": {
+      "n_shared": 39,
+      "n_private": 39,
+      "atom_len": 116,
+      "fsq_levels": [
+        2
+      ]
+    },
+    "2": {
+      "n_shared": 44,
+      "n_private": 58,
+      "atom_len": 48,
+      "fsq_levels": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "1": {
+      "n_shared": 32,
+      "n_private": 64,
+      "atom_len": 16,
+      "fsq_levels": [
+        8,
+        8,
+        8,
+        8
+      ]
+    }
+  },
+  "feasible": true,
+  "nominal_payload_bits": 1164,
+  "nominal_realized_cr": 498.8041237113402
+}

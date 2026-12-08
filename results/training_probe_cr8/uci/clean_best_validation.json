@@ -1,0 +1,17 @@
+{
+  "checkpoint_load": {
+    "missing": [],
+    "unexpected": []
+  },
+  "dataset": "uci",
+  "fsq_bits": 715200,
+  "mae": 0.2095742935468181,
+  "mse": 0.22244102535448754,
+  "nmse": 0.01263074398332165,
+  "normalization_bits": 114432,
+  "prefix_length": null,
+  "raw_bits": 6865920,
+  "realized_cr": 8.275862068965518,
+  "snr_db": 18.98571014404297,
+  "target_cr": 8.0
+}

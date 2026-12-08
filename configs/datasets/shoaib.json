@@ -1,0 +1,18 @@
+{
+  "name": "shoaib",
+  "data_subdir": "SHOAIB_Processed",
+  "modalities": ["smartphone_ACC", "smartphone_GYRO", "smartphone_MAG"],
+  "channels": {"smartphone_ACC": 3, "smartphone_GYRO": 3, "smartphone_MAG": 3},
+  "lengths": {"smartphone_ACC": 120, "smartphone_GYRO": 120, "smartphone_MAG": 120},
+  "atom_lens": {"smartphone_ACC": 16, "smartphone_GYRO": 16, "smartphone_MAG": 16},
+  "splits": {
+    "train": ["S0", "S1", "S2", "S3", "S4", "S5", "S6"],
+    "validation": ["S7"],
+    "test": ["S8", "S9"]
+  },
+  "modality_weights": {"smartphone_ACC": 10.0, "smartphone_GYRO": 5.0, "smartphone_MAG": 2.0},
+  "stft_modalities": ["smartphone_ACC", "smartphone_GYRO", "smartphone_MAG"],
+  "dtw_modalities": ["smartphone_ACC", "smartphone_GYRO", "smartphone_MAG"],
+  "correlation_modalities": ["smartphone_ACC", "smartphone_GYRO", "smartphone_MAG"]
+}
+

@@ -1,0 +1,186 @@
+{
+  "dataset": "wesad",
+  "target_cr": 100,
+  "input_length": 5600,
+  "modality_lengths": {
+    "chest_ECG": 5600,
+    "chest_EMG": 5600,
+    "wrist_ACC": 256,
+    "wrist_BVP": 512,
+    "wrist_EDA": 32,
+    "wrist_TEMP": 32
+  },
+  "modality_channels": {
+    "chest_ECG": 1,
+    "chest_EMG": 1,
+    "wrist_ACC": 3,
+    "wrist_BVP": 1,
+    "wrist_EDA": 1,
+    "wrist_TEMP": 1
+  },
+  "raw_bits": 401408,
+  "normalization_payload_bits": 512,
+  "normalization_bits_per_stat": 32,
+  "available_fsq_bits": 3502,
+  "estimated_encoder_len": 2800,
+  "original_mod_scales": {
+    "chest_ECG": [
+      8,
+      4,
+      2,
+      1
+    ],
+    "chest_EMG": [
+      8,
+      4,
+      2,
+      1
+    ],
+    "wrist_ACC": [
+      4,
+      2,
+      1
+    ],
+    "wrist_BVP": [
+      4,
+      2,
+      1
+    ],
+    "wrist_EDA": [
+      2,
+      1
+    ],
+    "wrist_TEMP": [
+      2,
+      1
+    ]
+  },
+  "mod_scales": {
+    "chest_ECG": [
+      8
+    ],
+    "chest_EMG": [
+      8
+    ],
+    "wrist_ACC": [
+      4
+    ],
+    "wrist_BVP": [
+      4
+    ],
+    "wrist_EDA": [
+      2
+    ],
+    "wrist_TEMP": [
+      2
+    ]
+  },
+  "modality_rate_weights": {
+    "chest_ACC": 21.875,
+    "chest_ECG": 21.875,
+    "chest_EMG": 21.875,
+    "chest_RESP": 21.875,
+    "chest_EDA": 21.875,
+    "chest_TEMP": 21.875,
+    "wrist_ACC": 1.0,
+    "wrist_BVP": 2.0,
+    "wrist_EDA": 0.125,
+    "wrist_TEMP": 0.125
+  },
+  "pruned_scales": [],
+  "single_scale_policy_applied": false,
+  "single_scale_upgrade_trace": [],
+  "scale_token_counts": {
+    "8": 1400,
+    "4": 192,
+    "2": 32
+  },
+  "min_required_bits": 1624,
+  "allocated_bits_per_code": {
+    "8": 2,
+    "4": 2,
+    "2": 10
+  },
+  "scale_configs": {
+    "64": {
+      "n_shared": 4,
+      "n_private": 4,
+      "atom_len": 512,
+      "fsq_levels": [
+        3,
+        3
+      ]
+    },
+    "32": {
+      "n_shared": 8,
+      "n_private": 8,
+      "atom_len": 256,
+      "fsq_levels": [
+        8,
+        7,
+        5
+      ]
+    },
+    "16": {
+      "n_shared": 12,
+      "n_private": 12,
+      "atom_len": 128,
+      "fsq_levels": [
+        8,
+        7,
+        5
+      ]
+    },
+    "8": {
+      "n_shared": 19,
+      "n_private": 19,
+      "atom_len": 234,
+      "fsq_levels": [
+        2,
+        2
+      ]
+    },
+    "4": {
+      "n_shared": 39,
+      "n_private": 39,
+      "atom_len": 116,
+      "fsq_levels": [
+        2,
+        2
+      ]
+    },
+    "2": {
+      "n_shared": 76,
+      "n_private": 101,
+      "atom_len": 69,
+      "fsq_levels": [
+        8,
+        8,
+        4,
+        4
+      ]
+    },
+    "1": {
+      "n_shared": 32,
+      "n_private": 64,
+      "atom_len": 16,
+      "fsq_levels": [
+        8,
+        8,
+        8,
+        8
+      ]
+    }
+  },
+  "feasible": true,
+  "modalities": [
+    "chest_ECG",
+    "chest_EMG",
+    "wrist_ACC",
+    "wrist_BVP",
+    "wrist_EDA",
+    "wrist_TEMP"
+  ],
+  "nominal_payload_bits": 4016,
+  "nominal_realized_cr": 99.95219123505976
+}

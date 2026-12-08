@@ -1,0 +1,52 @@
+dataset=uci host=gpu-5-43.int.turing.wpi.edu cuda_visible_devices=0
+0, NVIDIA L40S, 46068 MiB, 0 MiB
+{"epoch": 1, "learning_rate": 0.0002, "train": {"correlation": 0.0, "progressive": 1.5477254336530513, "reconstruction": 40.6612776409496, "soft_dtw": 0.0, "sparse": 2.1942198411984877, "total": 40.83799201791937}, "validation": {"correlation": 0.0, "progressive": 3.390460705757141, "reconstruction": 23.865325927734375, "soft_dtw": 0.0, "sparse": 4.217470502853393, "total": 24.246547126770018}}
+{"epoch": 2, "learning_rate": 0.0001970941817426052, "train": {"correlation": 0.0, "progressive": 0.8426500409841537, "reconstruction": 18.94428469917991, "soft_dtw": 0.0, "sparse": 2.4652473628520966, "total": 19.053202173926614}, "validation": {"correlation": 0.0, "progressive": 1.3607572793960572, "reconstruction": 21.1412145614624, "soft_dtw": 0.0, "sparse": 4.400466346740723, "total": 21.321295166015624}}
+{"epoch": 3, "learning_rate": 0.000188545602565321, "train": {"correlation": 0.0, "progressive": 0.7198829718611457, "reconstruction": 14.939651164141567, "soft_dtw": 0.0, "sparse": 2.945312269709327, "total": 15.041092612526633}, "validation": {"correlation": 0.0, "progressive": 1.0371754229068757, "reconstruction": 14.942635440826416, "soft_dtw": 0.0, "sparse": 4.425604820251465, "total": 15.090608978271485}}
+{"epoch": 4, "learning_rate": 0.00017485107481711012, "train": {"correlation": 0.0, "progressive": 0.5978799408132379, "reconstruction": 11.9739690693942, "soft_dtw": 0.0, "sparse": 2.617523578080264, "total": 12.059932405298406}, "validation": {"correlation": 0.0, "progressive": 0.8870409011840821, "reconstruction": 9.782315444946288, "soft_dtw": 0.0, "sparse": 4.413268995285034, "total": 9.915152168273925}}
+{"epoch": 5, "learning_rate": 0.00015680647467311557, "train": {"correlation": 0.0, "progressive": 0.5564186850732024, "reconstruction": 10.833713748238303, "soft_dtw": 0.0, "sparse": 2.4751155999573795, "total": 10.91410680250688}, "validation": {"correlation": 0.0, "progressive": 0.7860743880271912, "reconstruction": 9.272582054138184, "soft_dtw": 0.0, "sparse": 4.422297048568725, "total": 9.395412588119507}}
+{"epoch": 6, "learning_rate": 0.00013546048870425356, "train": {"correlation": 0.0, "progressive": 0.570889754051512, "reconstruction": 9.932187232104214, "soft_dtw": 0.0, "sparse": 2.783661349253221, "total": 10.01711275360801}, "validation": {"correlation": 0.0, "progressive": 0.7237459778785705, "reconstruction": 8.084949445724487, "soft_dtw": 0.0, "sparse": 4.394159650802612, "total": 8.201265668869018}}
+{"epoch": 7, "learning_rate": 0.0001120536680255323, "train": {"correlation": 0.0, "progressive": 0.5524798137220469, "reconstruction": 9.184029709209096, "soft_dtw": 0.0, "sparse": 2.852958717129447, "total": 9.267807245254517}, "validation": {"correlation": 0.0, "progressive": 0.7642169892787933, "reconstruction": 7.56976728439331, "soft_dtw": 0.0, "sparse": 4.434047698974609, "total": 7.69052939414978}}
+{"epoch": 8, "learning_rate": 8.79463319744677e-05, "train": {"correlation": 0.0, "progressive": 0.5253580930558118, "reconstruction": 9.031419884074818, "soft_dtw": 0.0, "sparse": 2.5796821957284752, "total": 9.109752503308384}, "validation": {"correlation": 0.0, "progressive": 0.6960985660552979, "reconstruction": 6.9421473979949955, "soft_dtw": 0.0, "sparse": 4.442119359970093, "total": 7.0561785221099855}}
+{"epoch": 9, "learning_rate": 6.453951129574644e-05, "train": {"correlation": 0.0, "progressive": 0.5096996981989254, "reconstruction": 8.831767591563137, "soft_dtw": 0.0, "sparse": 2.4757108850912615, "total": 8.907494707541032}, "validation": {"correlation": 0.0, "progressive": 0.6723518133163452, "reconstruction": 6.426851844787597, "soft_dtw": 0.0, "sparse": 4.468438053131104, "total": 6.538771486282348}}
+{"epoch": 10, "learning_rate": 4.3193525326884435e-05, "train": {"correlation": 0.0, "progressive": 0.5184006101705811, "reconstruction": 8.349330804564737, "soft_dtw": 0.0, "sparse": 2.6646955880251797, "total": 8.427817788991062}, "validation": {"correlation": 0.0, "progressive": 0.6468346774578094, "reconstruction": 6.016769742965698, "soft_dtw": 0.0, "sparse": 4.473975753784179, "total": 6.126192903518676}}
+{"epoch": 11, "learning_rate": 2.514892518288988e-05, "train": {"correlation": 0.0, "progressive": 0.5203675864772364, "reconstruction": 7.9121553030881016, "soft_dtw": 0.0, "sparse": 2.776970229365609, "total": 7.991961760954424}, "validation": {"correlation": 0.0, "progressive": 0.6418195366859436, "reconstruction": 5.807390880584717, "soft_dtw": 0.0, "sparse": 4.49754228591919, "total": 5.916548204421997}}
+{"epoch": 12, "learning_rate": 1.1454397434679021e-05, "train": {"correlation": 0.0, "progressive": 0.5161053931171243, "reconstruction": 7.790209033272483, "soft_dtw": 0.0, "sparse": 2.693840831518173, "total": 7.868757876482877}, "validation": {"correlation": 0.0, "progressive": 0.6587460994720459, "reconstruction": 5.730517435073852, "soft_dtw": 0.0, "sparse": 4.528914308547973, "total": 5.84168119430542}}
+{"epoch": 13, "learning_rate": 2.905818257394799e-06, "train": {"correlation": 0.0, "progressive": 0.5171440954912793, "reconstruction": 8.055169766599482, "soft_dtw": 0.0, "sparse": 2.679294290867719, "total": 8.13367713581432}, "validation": {"correlation": 0.0, "progressive": 0.6568844318389893, "reconstruction": 5.657952165603637, "soft_dtw": 0.0, "sparse": 4.525552988052368, "total": 5.768896102905273}}
+{"epoch": 14, "learning_rate": 9.999999999999998e-08, "train": {"correlation": 0.0, "progressive": 0.5234968113628301, "reconstruction": 7.796581430868669, "soft_dtw": 0.0, "sparse": 2.7299803874709387, "total": 7.876230911775068}, "validation": {"correlation": 0.0, "progressive": 0.656525480747223, "reconstruction": 5.619426155090332, "soft_dtw": 0.0, "sparse": 4.528477811813355, "total": 5.730363464355468}}
+{"epoch": 15, "learning_rate": 9.999999999999998e-08, "train": {"correlation": 0.0, "progressive": 0.5165895291350104, "reconstruction": 7.776025078513405, "soft_dtw": 0.0, "sparse": 2.63480361754244, "total": 7.85403206131675}, "validation": {"correlation": 0.0, "progressive": 0.6564987480640412, "reconstruction": 5.616946697235107, "soft_dtw": 0.0, "sparse": 4.528531217575074, "total": 5.727881813049317}}
+{
+  "checkpoint_load": {
+    "missing": [],
+    "unexpected": []
+  },
+  "dataset": "uci",
+  "fsq_bits": 715200,
+  "mae": 0.2095742935468181,
+  "mse": 0.22244102535448754,
+  "nmse": 0.01263074398332165,
+  "normalization_bits": 114432,
+  "prefix_length": null,
+  "raw_bits": 6865920,
+  "realized_cr": 8.275862068965518,
+  "snr_db": 18.98571014404297,
+  "target_cr": 8.0
+}
+{
+  "checkpoint_load": {
+    "missing": [],
+    "unexpected": []
+  },
+  "dataset": "uci",
+  "fsq_bits": 715200,
+  "mae": 0.13476944214470113,
+  "mse": 0.0910109556762209,
+  "nmse": 0.005167824051304616,
+  "normalization_bits": 114432,
+  "prefix_length": null,
+  "raw_bits": 6865920,
+  "realized_cr": 8.275862068965518,
+  "snr_db": 22.866923809051514,
+  "target_cr": 8.0
+}
+completed dataset=uci

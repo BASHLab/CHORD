@@ -1,0 +1,17 @@
+{
+  "checkpoint_load": {
+    "missing": [],
+    "unexpected": []
+  },
+  "dataset": "dalia",
+  "fsq_bits": 6931200,
+  "mae": 0.08201563934062907,
+  "mse": 0.45576596482330856,
+  "nmse": 0.0029431077498775515,
+  "normalization_bits": 57600,
+  "prefix_length": null,
+  "raw_bits": 58060800,
+  "realized_cr": 8.307692307692308,
+  "snr_db": 25.31193733215332,
+  "target_cr": 8.0
+}

@@ -1,0 +1,17 @@
+{
+  "checkpoint_load": {
+    "missing": [],
+    "unexpected": []
+  },
+  "dataset": "hhar",
+  "fsq_bits": 1920000,
+  "mae": 0.30694434183256714,
+  "mse": 0.33802198618774865,
+  "nmse": 0.01991711842520902,
+  "normalization_bits": 307200,
+  "prefix_length": null,
+  "raw_bits": 18432000,
+  "realized_cr": 8.275862068965518,
+  "snr_db": 17.007734775543213,
+  "target_cr": 8.0
+}

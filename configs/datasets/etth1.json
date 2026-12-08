@@ -1,0 +1,14 @@
+{
+  "name": "etth1",
+  "data_subdir": "ETTH1_Processed",
+  "modalities": ["HUFL", "HULL", "MUFL", "MULL", "LUFL", "LULL", "OT"],
+  "channels": {"HUFL": 1, "HULL": 1, "MUFL": 1, "MULL": 1, "LUFL": 1, "LULL": 1, "OT": 1},
+  "lengths": {"HUFL": 512, "HULL": 512, "MUFL": 512, "MULL": 512, "LUFL": 512, "LULL": 512, "OT": 512},
+  "atom_lens": {"HUFL": 64, "HULL": 64, "MUFL": 64, "MULL": 64, "LUFL": 64, "LULL": 64, "OT": 64},
+  "splits": {"train": ["train"], "validation": ["val"], "test": ["test"]},
+  "modality_weights": {"HUFL": 1.0, "HULL": 1.0, "MUFL": 1.0, "MULL": 1.0, "LUFL": 1.0, "LULL": 1.0, "OT": 1.0},
+  "stft_modalities": [],
+  "dtw_modalities": [],
+  "correlation_modalities": []
+}
+

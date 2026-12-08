@@ -1,0 +1,125 @@
+dataset=dalia host=gpu-5-22.int.turing.wpi.edu cuda_visible_devices=0
+0, NVIDIA L40S, 46068 MiB, 0 MiB
+{"epoch": 1, "learning_rate": 0.0002, "train": {"correlation": 0.0, "progressive": 2.1193361526727674, "reconstruction": 9.194631019830704, "soft_dtw": 0.0, "sparse": 6.345589251518249, "total": 9.470020474195481}, "validation": {"correlation": 0.0, "progressive": 1.2607677674293518, "reconstruction": 2.625485963821411, "soft_dtw": 0.0, "sparse": 10.159610691070556, "total": 2.8531588387489317}}
+{"epoch": 2, "learning_rate": 0.0001970941817426052, "train": {"correlation": 0.0, "progressive": 0.8349387061595916, "reconstruction": 2.4133236664533615, "soft_dtw": 0.0, "sparse": 6.203049477338791, "total": 2.558848034143448}, "validation": {"correlation": 0.0, "progressive": 0.5811996176838875, "reconstruction": 2.001913149356842, "soft_dtw": 0.0, "sparse": 9.910656385421753, "total": 2.1591396713256836}}
+{"epoch": 3, "learning_rate": 0.000188545602565321, "train": {"correlation": 0.0, "progressive": 0.4682304862886667, "reconstruction": 8881.259197428823, "soft_dtw": 0.0, "sparse": 6.098198256492615, "total": 8881.366660572887}, "validation": {"correlation": 0.0, "progressive": 0.38382998764514925, "reconstruction": 1.7071641087532043, "soft_dtw": 0.0, "sparse": 9.79097318649292, "total": 1.8434568417072297}}
+{"epoch": 4, "learning_rate": 0.00017485107481711012, "train": {"correlation": 0.0, "progressive": 0.35008637331426146, "reconstruction": 1.4765725991129874, "soft_dtw": 0.0, "sparse": 6.11444339632988, "total": 1.5727256691455842}, "validation": {"correlation": 0.0, "progressive": 0.2763947314023972, "reconstruction": 1.4875201135873795, "soft_dtw": 0.0, "sparse": 9.620967350006104, "total": 1.6113692581653596}}
+{"epoch": 5, "learning_rate": 0.00015680647467311557, "train": {"correlation": 0.0, "progressive": 0.29779825016856193, "reconstruction": 1.352376528084278, "soft_dtw": 0.0, "sparse": 5.899411203861237, "total": 1.4411504638195038}, "validation": {"correlation": 0.0, "progressive": 0.25720166340470313, "reconstruction": 1.3406929576396942, "soft_dtw": 0.0, "sparse": 9.558542280197143, "total": 1.461998537182808}}
+{"epoch": 6, "learning_rate": 0.00013546048870425356, "train": {"correlation": 0.0, "progressive": 0.25955635868012905, "reconstruction": 1.271049064695835, "soft_dtw": 0.0, "sparse": 5.953239554166794, "total": 1.3565370869636535}, "validation": {"correlation": 0.0, "progressive": 0.22489914193749427, "reconstruction": 1.3115833985805512, "soft_dtw": 0.0, "sparse": 9.484170083999635, "total": 1.4289150136709212}}
+{"epoch": 7, "learning_rate": 0.0001120536680255323, "train": {"correlation": 0.0, "progressive": 0.24664165116846562, "reconstruction": 1.2197065284848214, "soft_dtw": 0.0, "sparse": 5.786904133558274, "total": 1.302239736020565}, "validation": {"correlation": 0.0, "progressive": 0.2150442422926426, "reconstruction": 1.1829037725925446, "soft_dtw": 0.0, "sparse": 9.430338153839111, "total": 1.298711583018303}}
+{"epoch": 8, "learning_rate": 8.79463319744677e-05, "train": {"correlation": 0.0, "progressive": 0.23145540982484816, "reconstruction": 1.1192807847261428, "soft_dtw": 0.0, "sparse": 5.81704456448555, "total": 1.2005967745184898}, "validation": {"correlation": 0.0, "progressive": 0.21102495223283768, "reconstruction": 1.1339394599199295, "soft_dtw": 0.0, "sparse": 9.427263622283936, "total": 1.2493145900964737}}
+{"epoch": 9, "learning_rate": 6.453951129574644e-05, "train": {"correlation": 0.0, "progressive": 0.22225428618490695, "reconstruction": 6483.056166703105, "soft_dtw": 0.0, "sparse": 5.806219942569733, "total": 6483.136158341467}, "validation": {"correlation": 0.0, "progressive": 0.21031584322452546, "reconstruction": 1.1094863414764404, "soft_dtw": 0.0, "sparse": 9.391400489807129, "total": 1.224431926012039}}
+{"epoch": 10, "learning_rate": 4.3193525326884435e-05, "train": {"correlation": 0.0, "progressive": 0.22195077143609523, "reconstruction": 4262.766299452185, "soft_dtw": 0.0, "sparse": 5.72189305305481, "total": 4262.845715303719}, "validation": {"correlation": 0.0, "progressive": 0.20326858565211295, "reconstruction": 1.0687325674295425, "soft_dtw": 0.0, "sparse": 9.390267639160156, "total": 1.1829621034860611}}
+{"epoch": 11, "learning_rate": 2.514892518288988e-05, "train": {"correlation": 0.0, "progressive": 0.21682710453867912, "reconstruction": 1.0364166975021363, "soft_dtw": 0.0, "sparse": 5.936726289987564, "total": 1.1174666711688042}, "validation": {"correlation": 0.0, "progressive": 0.20990879073739052, "reconstruction": 1.051753299832344, "soft_dtw": 0.0, "sparse": 9.396894044876099, "total": 1.1667131173610688}}
+{"epoch": 12, "learning_rate": 1.1454397434679021e-05, "train": {"correlation": 0.0, "progressive": 0.21481440782546998, "reconstruction": 1.0299307177960872, "soft_dtw": 0.0, "sparse": 5.623927259445191, "total": 1.1076514342427253}, "validation": {"correlation": 0.0, "progressive": 0.19991067051887512, "reconstruction": 1.0170271360874177, "soft_dtw": 0.0, "sparse": 9.381365833282471, "total": 1.1308318626880647}}
+{"epoch": 13, "learning_rate": 2.905818257394799e-06, "train": {"correlation": 0.0, "progressive": 0.21364665895700455, "reconstruction": 8384.602022746802, "soft_dtw": 0.0, "sparse": 5.739208947420121, "total": 8384.680789958238}, "validation": {"correlation": 0.0, "progressive": 0.19916962459683418, "reconstruction": 1.005956305861473, "soft_dtw": 0.0, "sparse": 9.381528816223145, "total": 1.119688554406166}}
+{"epoch": 14, "learning_rate": 9.999999999999998e-08, "train": {"correlation": 0.0, "progressive": 0.21614080864936114, "reconstruction": 1.0375158947706222, "soft_dtw": 0.0, "sparse": 5.8322369062900545, "total": 1.1174523454904557}, "validation": {"correlation": 0.0, "progressive": 0.19951530039310456, "reconstruction": 0.9906211572885514, "soft_dtw": 0.0, "sparse": 9.380334615707397, "total": 1.104376027584076}}
+{"epoch": 15, "learning_rate": 9.999999999999998e-08, "train": {"correlation": 0.0, "progressive": 0.21268182717263698, "reconstruction": 0.9769482672214508, "soft_dtw": 0.0, "sparse": 5.69968286395073, "total": 1.0552132742106914}, "validation": {"correlation": 0.0, "progressive": 0.19948431968688965, "reconstruction": 0.9888595825433731, "soft_dtw": 0.0, "sparse": 9.380206899642944, "total": 1.102610086798668}}
+{
+  "checkpoint_load": {
+    "missing": [],
+    "unexpected": []
+  },
+  "dataset": "dalia",
+  "fsq_bits": 6931200,
+  "mae": 0.08201563934062907,
+  "mse": 0.45576596482330856,
+  "nmse": 0.0029431077498775515,
+  "normalization_bits": 57600,
+  "prefix_length": null,
+  "raw_bits": 58060800,
+  "realized_cr": 8.307692307692308,
+  "snr_db": 25.31193733215332,
+  "target_cr": 8.0
+}
+{
+  "checkpoint_load": {
+    "missing": [],
+    "unexpected": [
+      "private_dictionaries.8_wrist_ACC.shapelets",
+      "private_dictionaries.8_wrist_BVP.shapelets",
+      "private_dictionaries.8_wrist_EDA.shapelets",
+      "private_dictionaries.8_wrist_TEMP.shapelets",
+      "private_dictionaries.4_wrist_EDA.shapelets",
+      "private_dictionaries.4_wrist_TEMP.shapelets",
+      "private_quantizers.8_wrist_ACC.project_in.weight",
+      "private_quantizers.8_wrist_ACC.project_in.bias",
+      "private_quantizers.8_wrist_ACC.fsq._levels",
+      "private_quantizers.8_wrist_ACC.fsq._basis",
+      "private_quantizers.8_wrist_ACC.project_out.weight",
+      "private_quantizers.8_wrist_ACC.project_out.bias",
+      "private_quantizers.8_wrist_BVP.project_in.weight",
+      "private_quantizers.8_wrist_BVP.project_in.bias",
+      "private_quantizers.8_wrist_BVP.fsq._levels",
+      "private_quantizers.8_wrist_BVP.fsq._basis",
+      "private_quantizers.8_wrist_BVP.project_out.weight",
+      "private_quantizers.8_wrist_BVP.project_out.bias",
+      "private_quantizers.8_wrist_EDA.project_in.weight",
+      "private_quantizers.8_wrist_EDA.project_in.bias",
+      "private_quantizers.8_wrist_EDA.fsq._levels",
+      "private_quantizers.8_wrist_EDA.fsq._basis",
+      "private_quantizers.8_wrist_EDA.project_out.weight",
+      "private_quantizers.8_wrist_EDA.project_out.bias",
+      "private_quantizers.8_wrist_TEMP.project_in.weight",
+      "private_quantizers.8_wrist_TEMP.project_in.bias",
+      "private_quantizers.8_wrist_TEMP.fsq._levels",
+      "private_quantizers.8_wrist_TEMP.fsq._basis",
+      "private_quantizers.8_wrist_TEMP.project_out.weight",
+      "private_quantizers.8_wrist_TEMP.project_out.bias",
+      "private_quantizers.4_wrist_EDA.project_in.weight",
+      "private_quantizers.4_wrist_EDA.project_in.bias",
+      "private_quantizers.4_wrist_EDA.fsq._levels",
+      "private_quantizers.4_wrist_EDA.fsq._basis",
+      "private_quantizers.4_wrist_EDA.project_out.weight",
+      "private_quantizers.4_wrist_EDA.project_out.bias",
+      "private_quantizers.4_wrist_TEMP.project_in.weight",
+      "private_quantizers.4_wrist_TEMP.project_in.bias",
+      "private_quantizers.4_wrist_TEMP.fsq._levels",
+      "private_quantizers.4_wrist_TEMP.fsq._basis",
+      "private_quantizers.4_wrist_TEMP.project_out.weight",
+      "private_quantizers.4_wrist_TEMP.project_out.bias",
+      "private_decoders.8_wrist_ACC.dictionary.shapelets",
+      "private_decoders.8_wrist_BVP.dictionary.shapelets",
+      "private_decoders.8_wrist_EDA.dictionary.shapelets",
+      "private_decoders.8_wrist_TEMP.dictionary.shapelets",
+      "private_decoders.4_wrist_EDA.dictionary.shapelets",
+      "private_decoders.4_wrist_TEMP.dictionary.shapelets",
+      "private_projectors.8_wrist_ACC.weight",
+      "private_projectors.8_wrist_BVP.weight",
+      "private_projectors.8_wrist_EDA.weight",
+      "private_projectors.8_wrist_TEMP.weight",
+      "private_projectors.4_wrist_EDA.weight",
+      "private_projectors.4_wrist_TEMP.weight",
+      "private_unprojectors.8_wrist_ACC.0.weight",
+      "private_unprojectors.8_wrist_ACC.0.bias",
+      "private_unprojectors.8_wrist_ACC.2.weight",
+      "private_unprojectors.8_wrist_BVP.0.weight",
+      "private_unprojectors.8_wrist_BVP.0.bias",
+      "private_unprojectors.8_wrist_BVP.2.weight",
+      "private_unprojectors.8_wrist_EDA.0.weight",
+      "private_unprojectors.8_wrist_EDA.0.bias",
+      "private_unprojectors.8_wrist_EDA.2.weight",
+      "private_unprojectors.8_wrist_TEMP.0.weight",
+      "private_unprojectors.8_wrist_TEMP.0.bias",
+      "private_unprojectors.8_wrist_TEMP.2.weight",
+      "private_unprojectors.4_wrist_EDA.0.weight",
+      "private_unprojectors.4_wrist_EDA.0.bias",
+      "private_unprojectors.4_wrist_EDA.2.weight",
+      "private_unprojectors.4_wrist_TEMP.0.weight",
+      "private_unprojectors.4_wrist_TEMP.0.bias",
+      "private_unprojectors.4_wrist_TEMP.2.weight"
+    ]
+  },
+  "dataset": "dalia",
+  "fsq_bits": 6931200,
+  "mae": 0.03285901977810955,
+  "mse": 0.07559743849005784,
+  "nmse": 0.000488170298493518,
+  "normalization_bits": 57600,
+  "prefix_length": null,
+  "raw_bits": 58060800,
+  "realized_cr": 8.307692307692308,
+  "snr_db": 33.11428785324097,
+  "target_cr": 8.0
+}
+completed dataset=dalia

@@ -1,0 +1,17 @@
+{
+  "checkpoint_load": {
+    "missing": [],
+    "unexpected": []
+  },
+  "dataset": "wesad",
+  "fsq_bits": 18078400,
+  "mae": 0.042928685949171236,
+  "mse": 0.07725393911382362,
+  "nmse": 0.00045555936014068303,
+  "normalization_bits": 89600,
+  "prefix_length": null,
+  "raw_bits": 147660800,
+  "realized_cr": 8.127520915896081,
+  "snr_db": 33.414549827575684,
+  "target_cr": 8.0
+}
